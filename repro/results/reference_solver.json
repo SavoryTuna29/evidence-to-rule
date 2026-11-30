@@ -1,0 +1,69 @@
+{
+ "outcome": {
+  "val_acc": 0.6339583396911621,
+  "per_class": {
+   "cyclic": 0.7043189406394958,
+   "regional": 0.930402934551239,
+   "counter": 0.9999999403953552,
+   "cooldown": 0.625806450843811,
+   "momentum": 0.2142857164144516,
+   "goal_seeker": 0.03010033443570137,
+   "reciprocator": 0.8305084705352783,
+   "deceiver": 0.6734694242477417,
+   "attractor": 0.4848484694957733,
+   "detour_seeker": 0.41750839352607727,
+   "reactive": 0.7929824590682983,
+   "perceiver": 0.6125461459159851,
+   "gate(cyclic,goal_seeker)": 0.5903614163398743,
+   "gate(cyclic,deceiver)": 0.700964629650116,
+   "gate(cyclic,cooldown)": 0.5773584842681885,
+   "noise": 0.9738562107086182
+  }
+ },
+ "outlong": {
+  "val_acc": 0.6833333373069763,
+  "per_class": {
+   "cyclic": 0.7508305311203003,
+   "regional": 0.9413919448852539,
+   "counter": 0.9999999403953552,
+   "cooldown": 0.8580645322799683,
+   "momentum": 0.23701298236846924,
+   "goal_seeker": 0.10367892682552338,
+   "reciprocator": 0.9016948938369751,
+   "deceiver": 0.737609326839447,
+   "attractor": 0.6397306323051453,
+   "detour_seeker": 0.5117844939231873,
+   "reactive": 0.761403501033783,
+   "perceiver": 0.7527675628662109,
+   "gate(cyclic,goal_seeker)": 0.4939758777618408,
+   "gate(cyclic,deceiver)": 0.7749196290969849,
+   "gate(cyclic,cooldown)": 0.5207546949386597,
+   "noise": 0.9640523195266724
+  }
+ },
+ "identifiable_40": [
+  "counter",
+  "cyclic",
+  "gate(cyclic,deceiver)",
+  "noise",
+  "reactive",
+  "reciprocator",
+  "regional"
+ ],
+ "identifiable_100": [
+  "cooldown",
+  "counter",
+  "cyclic",
+  "deceiver",
+  "gate(cyclic,deceiver)",
+  "noise",
+  "perceiver",
+  "reactive",
+  "reciprocator",
+  "regional"
+ ],
+ "outcome_item_solver_acc_identifiable": 0.8951612903225806,
+ "outcome_n_identifiable": 124,
+ "outlong_item_solver_acc_identifiable": 0.875,
+ "outlong_n_identifiable": 160
+}

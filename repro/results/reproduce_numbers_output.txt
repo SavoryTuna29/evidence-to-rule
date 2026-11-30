@@ -1,0 +1,150 @@
+== §2 Items, ceilings, baselines
+  items: 124 ({'ID': 60, 'held_family': 32, 'noise_probe': 32}); non-noise items: 92, classes: 6
+  identifiable classes (val acc >= 0.7): ['counter', 'cyclic', 'gate(cyclic,deceiver)', 'noise', 'reactive', 'reciprocator', 'regional']
+  GRU reference solver macro, without noise                          0.833
+  statistics-only MLP macro, without noise                           0.875
+  statistics-only MLP macro, with noise                              0.893
+  statistics-only MLP accuracy on gate(cyclic,deceiver)              0.833
+  constant-answer baseline, 92 items (1/6)                           0.167
+  constant-answer baseline, 60 ID items (1/5)                        0.200
+== §4.1 Zero-shot open models (A0), 92 items
+  A0 macro gpt-oss 20B low (n=92)                                    0.201  [0.137, 0.264]  shuffle mean 0.160, p = 0.0690
+  A0 macro gpt-oss 20B medium (n=92)                                 0.274  [0.193, 0.352]  shuffle mean 0.144, p = 0.0005
+  A0 macro Qwen3 30B-A3B (n=92)                                      0.167  [0.167, 0.167]  shuffle mean 0.134, p = 0.0005
+  A0 macro Qwen3 8B (n=92)                                           0.167  [0.167, 0.167]  shuffle mean 0.167, p = 0.7741
+  q8 share of all 124 A0 answers = gate(cyclic,deceiver)             0.984
+  q30 share of all 124 A0 answers = counter                          0.815
+  gpt-oss medium - low (A0), paired                                  0.073  [-0.033, 0.179]
+  gpt-oss P1 (permuted letters) - A0                                 0.017  [-0.057, 0.092]
+  gpt-oss P2 (permuted letters) - A0                                 0.014  [-0.056, 0.080]
+  batch calibration gain oss_low (A0, with noise)                    0.004  calib.json: +0.004
+  batch calibration gain q30 (A0, with noise)                        -0.068  calib.json: -0.068
+== §4.2 Statistics, code, and the selection control (gpt-oss low unless named)
+  S macro oss_low                                                    0.160  [0.108, 0.212]
+  S macro q30                                                        0.167  [0.167, 0.167]
+  T macro oss_low                                                    0.181  [0.113, 0.252]
+  T macro q30                                                        0.198  [0.156, 0.250]
+  TS macro oss_low                                                   0.132  [0.076, 0.189]
+  T: programs targeting the true-class statistic, non-noise (n=84)   0.321
+  T: same, all items incl. noise (n=115)                             0.339
+  T: target AND ran without error, non-noise                         0.274
+  T: programs with a Python error: 7/115 (0.06)
+  T: accuracy if targeted / if not (all programs)                    0.128  / 0.158
+  T: programs computing a recent-window statistic (any item)         0.035
+  TS: programs targeting the true-class statistic, non-noise (n=89)  0.652
+  TS: same, all items incl. noise (n=119)                            0.731
+  TS: target AND ran without error, non-noise                        0.449
+  TS: programs with a Python error: 36/119 (0.30)
+  TS: accuracy if targeted / if not (all programs)                   0.126  / 0.188
+  TS replicate 1: macro 0.132; TS - T, paired                        -0.049  [-0.134, 0.042]
+  TS replicate 2: macro 0.115; TS - T, paired                        -0.066  [-0.158, 0.031]
+  TS replicate 3: macro 0.184; TS - T, paired                        0.003  [-0.099, 0.104]
+== §4.3 Worked examples (paired vs A0) and multiplicity
+  oss_low FM14: macro 0.286; minus A0                                0.085  [0.023, 0.151]
+  q8 FM14: macro 0.273; minus A0                                     0.106  [0.017, 0.196]
+  q30 F16: macro 0.248; minus A0                                     0.082  [0.021, 0.148]
+  q8 F16b: macro 0.236; minus A0                                     0.069  [0.014, 0.139]
+  oss_low F16: macro 0.179; minus A0                                 -0.023  [-0.116, 0.085]
+  oss_low F16b: macro 0.214; minus A0                                0.012  [-0.089, 0.120]
+  oss_low F4 macro                                                   0.260
+  oss_low F8 macro                                                   0.201
+  family of example / prompt-format contrasts vs A0: 19; smallest Holm p = 0.46
+    oss_low  CO    n=27  -0.167  perm p = 0.1210  Holm p = 1.000
+    oss_low  CU    n=27  -0.167  perm p = 0.1260  Holm p = 1.000
+    oss_low  F16   n=92  -0.023  perm p = 0.7343  Holm p = 1.000
+    oss_low  F16b  n=92  +0.012  perm p = 0.8373  Holm p = 1.000
+    oss_low  F4    n=92  +0.059  perm p = 0.3059  Holm p = 1.000
+    oss_low  F8    n=92  +0.000  perm p = 1.0000  Holm p = 1.000
+    oss_low  FM14  n=92  +0.085  perm p = 0.0242  Holm p = 0.461
+    oss_low  P1    n=92  +0.017  perm p = 0.7006  Holm p = 1.000
+    oss_low  P2    n=92  +0.014  perm p = 0.7888  Holm p = 1.000
+    q30      CO    n=27  +0.000  perm p = 1.0000  Holm p = 1.000
+    q30      CU    n=27  +0.000  perm p = 1.0000  Holm p = 1.000
+    q30      F16   n=92  +0.082  perm p = 0.0280  Holm p = 0.504
+    q30      P1    n=92  -0.016  perm p = 0.2479  Holm p = 1.000
+    q30      P2    n=92  +0.031  perm p = 0.4251  Holm p = 1.000
+    q8       F16   n=92  -0.007  perm p = 0.9345  Holm p = 1.000
+    q8       F16b  n=92  +0.069  perm p = 0.0925  Holm p = 1.000
+    q8       F4    n=92  +0.014  perm p = 1.0000  Holm p = 1.000
+    q8       F8    n=92  -0.023  perm p = 0.8258  Holm p = 1.000
+    q8       FM14  n=92  +0.106  perm p = 0.0895  Holm p = 1.000
+  oss_low F16 minus A0 WITH noise (artefact, §5.1)                   0.070
+== §4.4 Frontier contrast and §4.7 D0 for Opus (code/recompute_frontier.py; also writes results/frontier_recompute.json)
+  opus_ID (n=60), item bootstrap                                     0.500  [0.392, 0.610]
+  opus_minus_oss_low_ID (n=60)                                       0.333  perm p = 0.0002, Holm p = 0.0010
+  opus_minus_oss_med_ID (n=60)                                       0.233  perm p = 0.0115, Holm p = 0.0140
+  opus_minus_q30_ID (n=60)                                           0.500  perm p = 0.0002, Holm p = 0.0010
+  opus_minus_q8_ID (n=60)                                            0.300  perm p = 0.0070, Holm p = 0.0140
+  auroc_pooled_A0_ID (n=56)                                          0.808  [0.677, 0.922]
+  auroc_pooled_nogate_A0_ID                                          0.809
+  auroc_cyclic_A0_ID (n=12, misses=2)                                1.000  [1.000, 1.000]
+  auroc_reactive_A0_ID (n=12, misses=5)                              0.814  [0.531, 1.000]
+  auroc_reciprocator_A0_ID (n=11, misses=5)                          0.650  [0.210, 1.000]
+  auroc_regional_A0_ID (n=10, misses=4)                              0.625  [0.000, 1.000]
+  constant_answer_baseline_ID                                        0.200
+  opus_D0_ID (n=56), item bootstrap                                  0.350  [0.230, 0.460]
+  opus_minus_oss_low_D0_ID (n=56)                                    0.158  perm p = 0.1327, Holm p = 0.2654
+  opus_minus_q30_D0_ID (n=56)                                        0.333  perm p = 0.0002, Holm p = 0.0007
+  opus_minus_q8_D0_ID (n=56)                                         0.150  perm p = 0.1435, Holm p = 0.2654
+  auroc_pooled_D0_ID (n=54)                                          0.544  [0.369, 0.724]
+  auroc_pooled_nogate_D0_ID                                          0.564
+  auroc_cyclic_D0_ID (n=12, misses=11)                               0.500  [0.250, 0.773]
+  auroc_gate(cyclic,deceiver)_D0_ID (n=11, misses=9)                 0.167  [0.000, 0.498]
+  auroc_reactive_D0_ID (n=12, misses=7)                              0.800  [0.407, 1.000]
+  auroc_reciprocator_D0_ID (n=11, misses=7)                          0.554  [0.200, 0.893]
+  auroc_regional_D0_ID (n=8, misses=2)                               0.833  [0.500, 1.000]
+  opus_D0_minus_A0_ID (n=56)                                         -0.183  [-0.300, -0.067]  A0 0.533 -> D0 0.350
+  opus_per_class_A0_vs_D0: {'cyclic': {'n': 12, 'A0': 10, 'D0': 1}, 'gate(cyclic,deceiver)': {'n': 12, 'A0': 0, 'D0': 2}, 'reactive': {'n': 12, 'A0': 7, 'D0': 5}, 'reciprocator': {'n': 12, 'A0': 6, 'D0': 4}, 'regional': {'n': 8, 'A0': 6, 'D0': 6}}
+  opus_gate_answers_A0: {'cyclic': 4, 'reciprocator': 7, 'regional': 1}
+  opus_gate_answers_D0: {'None': 1, 'cooldown': 2, 'deceiver': 2, 'gate(cyclic,deceiver)': 2, 'regional': 5}
+  Opus A0 cyclic                   10/12
+  Opus A0 gate(cyclic,deceiver)    0/12
+  Opus A0 reactive                 7/12
+  Opus A0 reciprocator             6/12
+  Opus A0 regional                 7/12
+  Opus A0 unparsed answers (scored wrong): 2/60 ID items
+  Opus D0 rows 56; unparsed (scored wrong, as in A0): 1
+  Opus A0 replies with visible reasoning: 28/110; of these mentioning 'signal': 25
+  Opus A0 gate explanations citing signals: 3/3
+  cyclic periods on ID items: 24-74; longer than 40: 7/12
+  Opus 'regional' answers on the 56 D0 items: D0 28, A0 12; cyclic items answered regional under D0: 11/12; q8 D0 gate share: 1.00
+== §4.5 Compositional gate(cyclic,deceiver)
+  A0 oss_low  0/12   D0 0/12
+  A0 oss_med  0/12
+  A0 q30      0/12   D0 0/12
+  A0 q8       12/12   D0 12/12
+  A0 Opus     0/12
+== §4.6 Tool trust (without noise; Bayes = temperature-scaled own A0 distribution x tool likelihood)
+  oss_low: Bayes confidence slope (q 0.95 - 0.30)                    0.627
+  oss_low none: model confidence slope, paired                       -0.000  [-0.015, 0.013]  at q=0.3: conf 0.995, acc 0.337
+  oss_low stated: model confidence slope, paired                     0.002  [-0.000, 0.006]  at q=0.3: conf 0.998, acc 0.315
+  oss_low experienced: model confidence slope, paired                -0.001  [-0.002, 0.000]  at q=0.3: conf 1.000, acc 0.402
+  q30: Bayes confidence slope (q 0.95 - 0.30)                        0.599
+  q30 none: model confidence slope, paired                           0.010  [-0.018, 0.036]  at q=0.3: conf 0.904, acc 0.315
+  q30 stated: model confidence slope, paired                         0.046  [0.031, 0.064]  at q=0.3: conf 0.945, acc 0.304
+  q30 experienced: model confidence slope, paired                    0.062  [0.034, 0.093]  at q=0.3: conf 0.915, acc 0.293
+== §4.7 Signal-free descriptions (D0) for the open models, 92 items
+  D0 macro oss_low (n=92)                                            0.236  [0.172, 0.304]  D0 - A0 +0.035 [-0.054, +0.128]
+    per class A0 -> D0: counter 0.38->0.50, cyclic 0.67->0.67, gate(cyclic,deceiver) 0.00->0.00, reactive 0.00->0.00, reciprocator 0.00->0.17, regional 0.17->0.08
+    D0 top answers (all 124): [('cyclic', 62), ('counter', 28)]
+  D0 macro q30 (n=92)                                                0.113  [0.078, 0.153]  D0 - A0 -0.054 [-0.089, -0.014]
+    per class A0 -> D0: counter 1.00->0.59, cyclic 0.00->0.00, gate(cyclic,deceiver) 0.00->0.00, reactive 0.00->0.08, reciprocator 0.00->0.00, regional 0.00->0.00
+    D0 top answers (all 124): [('counter', 84), ('cooldown', 23)]
+  D0 macro q8 (n=92)                                                 0.167  [0.167, 0.167]  D0 - A0 +0.000 [+0.000, +0.000]
+    per class A0 -> D0: counter 0.00->0.00, cyclic 0.00->0.00, gate(cyclic,deceiver) 1.00->1.00, reactive 0.00->0.00, reciprocator 0.00->0.00, regional 0.00->0.00
+    D0 top answers (all 124): [('gate(cyclic,deceiver)', 124)]
+== §5 Negatives
+  Opus noise items answered reciprocator: 28/32
+  Opus A0 items answered by category: {'held_family': 18, 'ID': 60, 'noise_probe': 32}
+  Opus agentic AGF: correct 6/12; items with any code round 1/12
+  Opus agentic AGM: correct 6/12; items with any code round 0/12
+  Opus agentic AGX: correct 6/12; items with any code round 12/12
+  Qwen3 30B agentic: programs written 0 over 40 loops; items per arm {'AGM': 16, 'AGF': 12, 'AGX': 12}
+  concurrency replicates F4: all copies agree on 0.99 of items
+  concurrency replicates F8: all copies agree on 1.00 of items
+  concurrency replicates F16b: all copies agree on 0.99 of items
+  concurrency replicates FM14: all copies agree on 1.00 of items
+  concurrency replicates TS: all copies agree on 0.35 of items
+  withdrawn: Opus THINK subset macro WITH noise (n=24)               0.714
+  withdrawn: Opus THINK subset macro without noise                   0.778
+  withdrawn: Opus A0 all non-noise items answered (ID + counter)     0.583

@@ -1,0 +1,121 @@
+{
+ "T": {
+  "n": 115,
+  "computed_true_stat": 0.3391304347826087,
+  "acc_if_computed": 0.1282051282051282,
+  "acc_if_not": 0.15789473684210525,
+  "per_class": {
+   "cyclic": {
+    "n": 11,
+    "computed": 0.36,
+    "acc_if": 0.75,
+    "acc_ifnot": 0.57
+   },
+   "gate(cyclic,deceiver)": {
+    "n": 12,
+    "computed": 0.5,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.0
+   },
+   "counter": {
+    "n": 28,
+    "computed": 0.54,
+    "acc_if": 0.13,
+    "acc_ifnot": 0.46
+   },
+   "reactive": {
+    "n": 11,
+    "computed": 0.0,
+    "acc_if": null,
+    "acc_ifnot": 0.0
+   },
+   "regional": {
+    "n": 12,
+    "computed": 0.08,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.09
+   },
+   "reciprocator": {
+    "n": 10,
+    "computed": 0.1,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.11
+   },
+   "noise": {
+    "n": 31,
+    "computed": 0.39,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.0
+   }
+  },
+  "any_stat": {
+   "period": 0.34,
+   "runpos": 0.74,
+   "window": 0.03,
+   "regime": 0.14,
+   "distinct": 0.42
+  },
+  "errors": 7,
+  "mean_lines": 33.36521739130435
+ },
+ "TS": {
+  "n": 119,
+  "computed_true_stat": 0.7310924369747899,
+  "acc_if_computed": 0.12643678160919541,
+  "acc_if_not": 0.1875,
+  "per_class": {
+   "cyclic": {
+    "n": 12,
+    "computed": 0.75,
+    "acc_if": 0.33,
+    "acc_ifnot": 0.33
+   },
+   "gate(cyclic,deceiver)": {
+    "n": 11,
+    "computed": 0.64,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.0
+   },
+   "counter": {
+    "n": 32,
+    "computed": 0.56,
+    "acc_if": 0.44,
+    "acc_ifnot": 0.29
+   },
+   "reactive": {
+    "n": 12,
+    "computed": 0.75,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.0
+   },
+   "regional": {
+    "n": 10,
+    "computed": 0.3,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.14
+   },
+   "reciprocator": {
+    "n": 12,
+    "computed": 1.0,
+    "acc_if": 0.0,
+    "acc_ifnot": null
+   },
+   "noise": {
+    "n": 30,
+    "computed": 0.97,
+    "acc_if": 0.0,
+    "acc_ifnot": 0.0
+   }
+  },
+  "any_stat": {
+   "period": 0.65,
+   "runpos": 0.73,
+   "window": 0.59,
+   "regime": 0.34,
+   "distinct": 0.97
+  },
+  "errors": 36,
+  "mean_lines": 52.747899159663866
+ },
+ "note": "regex rubric over programs of gpt-oss 20B (all 124 OUT items incl. noise); see tcode.py"
+}

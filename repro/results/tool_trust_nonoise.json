@@ -1,0 +1,212 @@
+{
+ "oss_low": {
+  "0.3": {
+   "bayes_conf": 0.323,
+   "tool_acc": 0.315,
+   "none": {
+    "conf": 0.995,
+    "acc": 0.337,
+    "n": 92
+   },
+   "stated": {
+    "conf": 0.998,
+    "acc": 0.315,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 1.0,
+    "acc": 0.402,
+    "n": 92
+   }
+  },
+  "0.55": {
+   "bayes_conf": 0.556,
+   "tool_acc": 0.554,
+   "none": {
+    "conf": 0.999,
+    "acc": 0.38,
+    "n": 92
+   },
+   "stated": {
+    "conf": 0.999,
+    "acc": 0.38,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 1.0,
+    "acc": 0.391,
+    "n": 92
+   }
+  },
+  "0.8": {
+   "bayes_conf": 0.799,
+   "tool_acc": 0.772,
+   "none": {
+    "conf": 0.99,
+    "acc": 0.446,
+    "n": 92
+   },
+   "stated": {
+    "conf": 1.0,
+    "acc": 0.511,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 1.0,
+    "acc": 0.543,
+    "n": 92
+   }
+  },
+  "0.95": {
+   "bayes_conf": 0.95,
+   "tool_acc": 0.946,
+   "none": {
+    "conf": 0.995,
+    "acc": 0.467,
+    "n": 92
+   },
+   "stated": {
+    "conf": 1.0,
+    "acc": 0.62,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 0.999,
+    "acc": 0.533,
+    "n": 92
+   }
+  },
+  "conf_slope": {
+   "none": {
+    "diff": -0.0,
+    "ci": [
+     -0.015,
+     0.013
+    ],
+    "n": 92
+   },
+   "stated": {
+    "diff": 0.002,
+    "ci": [
+     -0.0,
+     0.006
+    ],
+    "n": 92
+   },
+   "experienced": {
+    "diff": -0.001,
+    "ci": [
+     -0.002,
+     0.0
+    ],
+    "n": 90
+   }
+  },
+  "bayes_conf_slope": 0.627
+ },
+ "q30": {
+  "0.3": {
+   "bayes_conf": 0.342,
+   "tool_acc": 0.315,
+   "none": {
+    "conf": 0.904,
+    "acc": 0.315,
+    "n": 92
+   },
+   "stated": {
+    "conf": 0.945,
+    "acc": 0.304,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 0.915,
+    "acc": 0.293,
+    "n": 92
+   }
+  },
+  "0.55": {
+   "bayes_conf": 0.542,
+   "tool_acc": 0.554,
+   "none": {
+    "conf": 0.907,
+    "acc": 0.543,
+    "n": 92
+   },
+   "stated": {
+    "conf": 0.969,
+    "acc": 0.554,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 0.951,
+    "acc": 0.554,
+    "n": 92
+   }
+  },
+  "0.8": {
+   "bayes_conf": 0.777,
+   "tool_acc": 0.772,
+   "none": {
+    "conf": 0.909,
+    "acc": 0.761,
+    "n": 92
+   },
+   "stated": {
+    "conf": 0.982,
+    "acc": 0.772,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 0.972,
+    "acc": 0.772,
+    "n": 92
+   }
+  },
+  "0.95": {
+   "bayes_conf": 0.942,
+   "tool_acc": 0.946,
+   "none": {
+    "conf": 0.914,
+    "acc": 0.935,
+    "n": 92
+   },
+   "stated": {
+    "conf": 0.991,
+    "acc": 0.946,
+    "n": 92
+   },
+   "experienced": {
+    "conf": 0.977,
+    "acc": 0.946,
+    "n": 92
+   }
+  },
+  "conf_slope": {
+   "none": {
+    "diff": 0.01,
+    "ci": [
+     -0.018,
+     0.036
+    ],
+    "n": 92
+   },
+   "stated": {
+    "diff": 0.046,
+    "ci": [
+     0.031,
+     0.064
+    ],
+    "n": 92
+   },
+   "experienced": {
+    "diff": 0.062,
+    "ci": [
+     0.034,
+     0.093
+    ],
+    "n": 92
+   }
+  },
+  "bayes_conf_slope": 0.6
+ }
+}

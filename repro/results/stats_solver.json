@@ -1,0 +1,36 @@
+{
+ "val_acc": 0.6553124785423279,
+ "val_per_class": {
+  "cyclic": 0.7771739363670349,
+  "regional": 0.9431279897689819,
+  "counter": 1.0,
+  "cooldown": 0.7788944840431213,
+  "momentum": 0.2777777910232544,
+  "goal_seeker": 0.12980769574642181,
+  "reciprocator": 0.9479166865348816,
+  "deceiver": 0.7230769395828247,
+  "attractor": 0.6780487895011902,
+  "detour_seeker": 0.5947368144989014,
+  "reactive": 0.672897219657898,
+  "perceiver": 0.4697674512863159,
+  "gate(cyclic,goal_seeker)": 0.2331606149673462,
+  "gate(cyclic,deceiver)": 0.7487437129020691,
+  "gate(cyclic,cooldown)": 0.5756097435951233,
+  "noise": 0.970588207244873
+ },
+ "items_macro": 0.892857142857143,
+ "items_macro_ci": [
+  0.8330357142857142,
+  0.9523809523809524
+ ],
+ "items_per_class": {
+  "counter": 1.0,
+  "cyclic": 0.83,
+  "gate(cyclic,deceiver)": 0.83,
+  "noise": 1.0,
+  "reactive": 0.92,
+  "reciprocator": 0.92,
+  "regional": 0.75
+ },
+ "full_outcome_solver_items_macro": 0.8526785714285715
+}

@@ -1,0 +1,236 @@
+{
+ "oss_low": {
+  "A0": {
+   "n": 124,
+   "macro_raw": 0.17261904761904762,
+   "macro_cal": 0.17708333333333331,
+   "diff": 0.004464285714285698,
+   "diff_ci": [
+    0.0,
+    0.01339285714285715
+   ],
+   "top_prior": {
+    "cyclic": 0.727,
+    "counter": 0.188,
+    "regional": 0.042
+   },
+   "cal_answer_counts": {
+    "cooldown": 2,
+    "counter": 23,
+    "cyclic": 88,
+    "gate(cyclic,goal_seeker)": 1,
+    "goal_seeker": 1,
+    "noise": 2,
+    "perceiver": 1,
+    "reciprocator": 1,
+    "regional": 5
+   },
+   "per_class_cal": {
+    "counter": 0.38,
+    "cyclic": 0.67,
+    "gate(cyclic,deceiver)": 0.0,
+    "noise": 0.03,
+    "reactive": 0.0,
+    "reciprocator": 0.0,
+    "regional": 0.17
+   }
+  },
+  "S": {
+   "n": 121,
+   "macro_raw": 0.13748079877112135,
+   "macro_cal": 0.12557603686635946,
+   "diff": -0.01190476190476189,
+   "diff_ci": [
+    -0.035714285714285726,
+    0.0
+   ],
+   "top_prior": {
+    "cyclic": 0.818,
+    "counter": 0.066,
+    "cooldown": 0.041
+   },
+   "cal_answer_counts": {
+    "cooldown": 5,
+    "counter": 8,
+    "cyclic": 91,
+    "deceiver": 1,
+    "gate(cyclic,cooldown)": 1,
+    "momentum": 5,
+    "noise": 2,
+    "perceiver": 1,
+    "reciprocator": 4,
+    "regional": 3
+   },
+   "per_class_cal": {
+    "counter": 0.13,
+    "cyclic": 0.67,
+    "gate(cyclic,deceiver)": 0.0,
+    "noise": 0.0,
+    "reactive": 0.0,
+    "reciprocator": 0.08,
+    "regional": 0.0
+   }
+  },
+  "T": {
+   "n": 119,
+   "macro_raw": 0.16688311688311688,
+   "macro_cal": 0.16688311688311688,
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "top_prior": {
+    "cyclic": 0.561,
+    "counter": 0.136,
+    "reciprocator": 0.11
+   },
+   "cal_answer_counts": {
+    "attractor": 2,
+    "cooldown": 10,
+    "counter": 16,
+    "cyclic": 64,
+    "gate(cyclic,cooldown)": 1,
+    "gate(cyclic,goal_seeker)": 1,
+    "goal_seeker": 2,
+    "noise": 5,
+    "reciprocator": 13,
+    "regional": 5
+   },
+   "per_class_cal": {
+    "counter": 0.27,
+    "cyclic": 0.64,
+    "gate(cyclic,deceiver)": 0.0,
+    "noise": 0.0,
+    "reactive": 0.0,
+    "reciprocator": 0.18,
+    "regional": 0.08
+   }
+  }
+ },
+ "q30": {
+  "A0": {
+   "n": 124,
+   "macro_raw": 0.14285714285714285,
+   "macro_cal": 0.0744047619047619,
+   "diff": -0.06845238095238095,
+   "diff_ci": [
+    -0.0982142857142857,
+    -0.031249999999999986
+   ],
+   "top_prior": {
+    "counter": 0.595,
+    "cooldown": 0.15,
+    "gate(cyclic,goal_seeker)": 0.075
+   },
+   "cal_answer_counts": {
+    "attractor": 1,
+    "cooldown": 23,
+    "counter": 30,
+    "cyclic": 11,
+    "deceiver": 6,
+    "detour_seeker": 5,
+    "gate(cyclic,cooldown)": 4,
+    "gate(cyclic,goal_seeker)": 1,
+    "goal_seeker": 5,
+    "momentum": 7,
+    "noise": 5,
+    "perceiver": 1,
+    "reactive": 12,
+    "reciprocator": 6,
+    "regional": 7
+   },
+   "per_class_cal": {
+    "counter": 0.44,
+    "cyclic": 0.0,
+    "gate(cyclic,deceiver)": 0.0,
+    "noise": 0.0,
+    "reactive": 0.0,
+    "reciprocator": 0.08,
+    "regional": 0.0
+   }
+  },
+  "S": {
+   "n": 124,
+   "macro_raw": 0.14285714285714285,
+   "macro_cal": 0.10863095238095237,
+   "diff": -0.03422619047619048,
+   "diff_ci": [
+    -0.07142857142857142,
+    0.007440476190476192
+   ],
+   "top_prior": {
+    "counter": 0.871,
+    "reactive": 0.03,
+    "cooldown": 0.029
+   },
+   "cal_answer_counts": {
+    "cooldown": 4,
+    "counter": 55,
+    "cyclic": 5,
+    "deceiver": 3,
+    "detour_seeker": 5,
+    "gate(cyclic,cooldown)": 6,
+    "gate(cyclic,deceiver)": 5,
+    "gate(cyclic,goal_seeker)": 3,
+    "momentum": 1,
+    "noise": 5,
+    "perceiver": 1,
+    "reactive": 16,
+    "reciprocator": 3,
+    "regional": 12
+   },
+   "per_class_cal": {
+    "counter": 0.56,
+    "cyclic": 0.0,
+    "gate(cyclic,deceiver)": 0.0,
+    "noise": 0.03,
+    "reactive": 0.17,
+    "reciprocator": 0.0,
+    "regional": 0.0
+   }
+  },
+  "T": {
+   "n": 124,
+   "macro_raw": 0.17410714285714285,
+   "macro_cal": 0.10416666666666667,
+   "diff": -0.06994047619047618,
+   "diff_ci": [
+    -0.12797619047619047,
+    -0.011904761904761918
+   ],
+   "top_prior": {
+    "counter": 0.724,
+    "cooldown": 0.08,
+    "regional": 0.047
+   },
+   "cal_answer_counts": {
+    "attractor": 4,
+    "cooldown": 9,
+    "counter": 50,
+    "cyclic": 9,
+    "deceiver": 7,
+    "detour_seeker": 3,
+    "gate(cyclic,cooldown)": 6,
+    "gate(cyclic,deceiver)": 4,
+    "gate(cyclic,goal_seeker)": 1,
+    "goal_seeker": 1,
+    "momentum": 2,
+    "noise": 5,
+    "perceiver": 2,
+    "reactive": 11,
+    "reciprocator": 6,
+    "regional": 4
+   },
+   "per_class_cal": {
+    "counter": 0.5,
+    "cyclic": 0.0,
+    "gate(cyclic,deceiver)": 0.0,
+    "noise": 0.06,
+    "reactive": 0.08,
+    "reciprocator": 0.08,
+    "regional": 0.0
+   }
+  }
+ }
+}
