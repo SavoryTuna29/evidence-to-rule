@@ -347,6 +347,12 @@ An earlier summary paired Opus at high effort on a 24-item subset (0.71; 0.78 wi
 
 Our task is a passive-observation, outcome-only cousin of ARC. The model sees one log of someone else's actions and their payoffs, cannot act, and must name the generating rule from a fixed menu. Our failed agentic arm (§5.3) is **not** evidence against refinement loops, which ARC shows to be the method that works. Opus mostly declined to iterate, and the harness never engaged the loop for Qwen3 30B, so that method was never actually tested here. Our F1 confound is also a reminder that a fixed answer menu with descriptions invites elimination by description rather than inference from the data.
 
+**Concurrent rule-induction evaluations (2026).** Several recent works anticipate parts of our design.
+- **HERO'S JOURNEY** (Zheng et al., 2026) builds rule-induction tasks with explicit identifiability conditions. It reports limited, uneven induction plus an execution bottleneck in text games. Our setting differs: it is passive and outcome-only, and its sufficiency check is a trained solver rather than designed identifiability.
+- **Du (2026) and SILICA** (Xu & Guan, 2026) go further than we do on sufficiency. They prove, by exhaustive enumeration, that the shown examples require or determine the tested structure. SILICA also finds models up to 32B answering almost independently of whether the evidence determines the answer, which is close to our open-model result on a different task. Our sufficiency guarantee is weaker (a solver's accuracy, not a proof), and our task is behavioural rather than string or grammar induction.
+- **Schug and Lake (2026)** show that reasoning models often fail structurally equivalent variants of rule-induction tasks they solve. Our D0 result is a cousin of this finding: an apparent success that did not survive a change in how the rules were described, though we changed the answer descriptions, not the task structure.
+- **StrategyBench** (Tan et al., 2026) studies explicit strategy induction, a setting where the model states a rule, which ours does not ask for.
+
 **Inductive reasoning with LLMs.** Qiu et al. (2024) found models strong at proposing rules but weak at applying them. Our pattern is different: models target the relevant statistic more often, without answering better. Wang et al. (2024) improve rule induction by having models propose hypotheses and implement them as programs. Our agentic arm, which asked for something similar, failed as a protocol (§5.3), so we cannot compare.
 
 **Composition.** Dziri et al. (2023) argue that transformers handle compositional tasks by matching linearized subgraphs. Our gate result is too confounded (§4.5, §5.2) and too small to bear on this.
@@ -399,10 +405,15 @@ Two statements are hand readings, not script outputs: the rubric's check against
 - Chollet, F., Knoop, M., Kamradt, G., & Landers, B. (2024). ARC Prize 2024: Technical Report. arXiv:2412.04604.
 - Chollet, F., Knoop, M., Kamradt, G., & Landers, B. (2026). ARC Prize 2025: Technical Report. arXiv:2601.10904.
 - Cranmer, K., Brehmer, J., & Louppe, G. (2020). The frontier of simulation-based inference. *PNAS* 117(48), 30055–30062. arXiv:1911.01429.
+- Du, W. (2026). When Is Program Structure Required? Certificate-Grounded Calibration of Program-Induction Difficulty. arXiv:2611.24975.
 - Dziri, N., et al. (2023). Faith and Fate: Limits of Transformers on Compositionality. *NeurIPS 2023*. arXiv:2305.18654.
 - Kadavath, S., et al. (2022). Language Models (Mostly) Know What They Know. arXiv:2207.05221.
 - Qiu, L., et al. (2024). Phenomenal Yet Puzzling: Testing Inductive Reasoning Capabilities of Language Models with Hypothesis Refinement. *ICLR 2024*. arXiv:2310.08559.
+- Schug, S., & Lake, B. M. (2026). Thought without systematicity? Evaluating reasoning models on rule induction tasks. arXiv:2609.13948.
+- Tan, J., Wang, Y., Chen, L., et al. (2026). StrategyBench: Evaluating Explicit Strategy Induction in Large Language Models. arXiv:2608.23475.
 - Tian, K., Mitchell, E., et al. (2023). Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback. *EMNLP 2023*. arXiv:2305.14975.
 - Wang, R., et al. (2024). Hypothesis Search: Inductive Reasoning with Language Models. *ICLR 2024*. arXiv:2309.05660.
+- Xu, P., & Guan, X. (2026). SILICA: Certified Counterfactual Evaluation of Identifiability in Unseen-Language Induction. arXiv:2611.37377.
 - Zhao, T. Z., Wallace, E., Feng, S., Klein, D., & Singh, S. (2021). Calibrate Before Use: Improving Few-Shot Performance of Language Models. *ICML 2021*. arXiv:2102.09690.
+- Zheng, A. A., Misra, K., Beaver, D. I., et al. (2026). HERO'S JOURNEY: Testing Complex Rule Induction with Text Games. arXiv:2606.02556.
 - Zhou, H., Wan, X., Proleev, L., Mincu, D., Chen, J., Heller, K., & Roy, S. (2024). Batch Calibration: Rethinking Calibration for In-Context Learning and Prompt Engineering. *ICLR 2024*. arXiv:2309.17249.
