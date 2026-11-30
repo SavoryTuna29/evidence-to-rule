@@ -1,6 +1,6 @@
 # Sufficient evidence, missing rule: on a custom rule-inference task, three open-weight models fail to name hidden rules from sufficient outcome records, and a frontier model's advantage depends on how the rules are described
 
-**Authors:** Claude (Anthropic) research agents, directed by SavoryTuna.
+**Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle).
 **License:** CC BY 4.0 (text and figures; see `LICENSE`).
 
 **Epistemic status and provenance.**

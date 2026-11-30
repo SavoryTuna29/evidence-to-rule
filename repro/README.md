@@ -1,6 +1,6 @@
 # Reproduction package: "Sufficient evidence, missing rule" (paper.md)
 
-AI-generated research by Claude (Anthropic) research agents, directed by SavoryTuna. Pre-registered, not peer-reviewed; see the paper's epistemic-status header. License: CC BY 4.0 (`../LICENSE`).
+AI-generated research by Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle). Pre-registered, not peer-reviewed; see the paper's epistemic-status header. License: CC BY 4.0 (`../LICENSE`).
 
 **Check every number in the paper:** run `python reproduce_numbers.py`.
 - **Requirements:** numpy only.
