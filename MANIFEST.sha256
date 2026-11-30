@@ -1,9 +1,9 @@
-# Frozen 2026-11-30T11:41Z (final). Check from this folder: sha256sum -c MANIFEST.sha256
+# Frozen 2026-11-30T11:45Z (final). Check from this folder: sha256sum -c MANIFEST.sha256
 7f768700c016a2ae8e06addbacb145f795206d1018e7ed1cdf2a58bdb2a9431d *LICENSE
 96b44e46a3b1ac99fa298448d38c9dd3b88d7d09ea5455eca501c22da23aff69 *figs/fig1_local_ladder.png
 74da7a6038a0b53275a4e9d45b080ad24af7fb194c6af950e7f2280367e067fd *figs/fig2_frontier.png
 2eb87ea701fe2390b2d62f070f912f32f4bae5d761160a4f792bcc4722323e07 *figs/fig3_selection_gap.png
-7802cda7118555d7e62a30854ad8cc36b8167a3879f92df05d98f131f73df621 *paper.md
+122cec56d68c5899e3a4c82fcd54b9f0291f30d52343d258bf90afcffa1abc26 *paper.md
 5645a5f251416798f3575b68d047ebb8424aca153ea762394cb2bcd91fc8ab49 *repro/README.md
 9f54f294ddde3f1e07bf5a13765cc93858498caf225e4877e845672da26198b8 *repro/code/frontier_cli.py
 d05b931bd56c24e9ec4eab99f017a241e3275a47e7414d055728ffa56f4c54d1 *repro/code/ladder_baselines.py
